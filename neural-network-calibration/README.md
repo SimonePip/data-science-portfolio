@@ -27,4 +27,4 @@ These are the original 2022 notebook outputs, not results from a new experiment.
 - [Original coursework notebook](notebooks/neural-network-calibration.ipynb): historical code, technical assignment context, analysis and saved outputs; registration number, identifying metadata and administrative upload instructions omitted.
 - The notebook uses Python, TensorFlow/Keras, NumPy, pandas, scikit-learn and Matplotlib. The data download is included in the notebook. The original environment was Google Colab; package versions were not independently validated.
 
-The notebook includes the original references to Guo et al. (2017), Mukhoti et al. (2020) and Angelopoulos and Bates (2021). Technical course-provided instructions are retained for context; publication rights for course material should be confirmed before making this repository public.
+The notebook includes the original references to Guo et al. (2017), Mukhoti et al. (2020) and Angelopoulos and Bates (2021). Technical course-provided instructions are retained for context; course-provided material remains subject to its original rights.

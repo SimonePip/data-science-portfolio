@@ -26,4 +26,4 @@ Each project README explains the original scope, author contributions, dependenc
 
 ## Attribution and permissions
 
-Projects are individual or collaborative as documented in their READMEs. Third-party implementations, datasets and course materials retain their original terms. There is no blanket license for this collection. This is a private release candidate pending contributor and third-party rights review; see [release checklist](RELEASE_CHECKLIST.md).
+Projects are individual or collaborative as documented in their READMEs. Third-party implementations, datasets and course materials retain their original terms. There is no blanket license for this collection. This portfolio is intended to showcase academic work and research skills. Redistribution and reuse remain subject to the applicable rights and licenses.

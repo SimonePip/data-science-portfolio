@@ -35,7 +35,7 @@ The historical loss curves are recovered directly from the saved output of `graf
 
 ### Qualitative segmentation results
 
-The archived experiment generated 100 comparisons between the modified model, the pretrained ADE20K reference and ground-truth masks. Four regularly spaced examples were previously recovered; ADE20K-derived comparison images are withheld from this release candidate pending redistribution permission. The comparison notebook is retained for provenance. The two prediction overlays and annotation mask use different color mappings, and qualitative examples do not establish superior accuracy.
+The archived experiment generated 100 comparisons between the modified model, the pretrained ADE20K reference and ground-truth masks. Four regularly spaced examples were previously recovered; ADE20K-derived comparison images are not included in this portfolio pending redistribution permission. The comparison notebook is retained for provenance. The two prediction overlays and annotation mask use different color mappings, and qualitative examples do not establish superior accuracy.
 
 ## Notebooks
 
@@ -62,4 +62,4 @@ This is an archived coursework experiment, not a ready-to-run benchmark. The ori
 - MMCV CCA implementation (referenced in the original notebook): https://mmcv.readthedocs.io/en/latest/_modules/mmcv/ops/cc_attention.html
 - Hugging Face SegFormer source (v4.25.1): https://github.com/huggingface/transformers/blob/v4.25.1/src/transformers/models/segformer/modeling_segformer.py
 
-Private portfolio staging only: the original repository has no declared license. Confirm collaborator permission, applicable third-party code license/notice requirements, and permission to redistribute ADE20K-derived images before public redistribution.
+The original collaborative repository has no declared license. Third-party code attributions and licenses are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). ADE20K-derived comparison images are not distributed.

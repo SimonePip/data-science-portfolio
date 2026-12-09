@@ -21,4 +21,4 @@ Selected notebooks retain their historical algorithms and saved numerical output
 
 ## Attribution and provenance
 
-The original repository is [Network](https://github.com/SimonePip/Network). The coursework includes collaborative work; confirm individual attribution and consent before publication. The original repository also contains earlier notebook versions and a report that have not been included in this collection. Confirm permission to share the group work before public release.
+The original repository is [Network](https://github.com/SimonePip/Network). The coursework includes collaborative work; individual ownership of specific contributions is not claimed. The original repository also contains earlier notebook versions and a report that have not been included in this collection. 
