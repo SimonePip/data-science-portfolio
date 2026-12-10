@@ -8,7 +8,7 @@ Selected academic projects in machine learning, neural architecture design, mode
 
 | Project | Focus | Frameworks |
 | --- | --- | --- |
-| [SegFormer with Criss-Cross Attention](semantic-segmentation-segformer/) | Integration of eight spatial attention modules into a pretrained semantic segmentation architecture; selective fine-tuning | PyTorch, Transformers |
+| [SegFormer with Criss-Cross Attention](semantic-segmentation-segformer/) | Integration of eight spatial attention modules into a HuggingFace pretrained semantic segmentation architecture; selective fine-tuning | PyTorch, Transformers |
 | [Neural Network Calibration](neural-network-calibration/) | Individual implementation of a neural classifier, focal loss, reliability diagrams and exploratory conformal prediction | TensorFlow, Keras |
 | [YouTube Video Popularity Classification](statistical-learning/) | Retrospective classification, feature engineering, model comparison and exploratory explainability on 13,374 videos | scikit-learn, XGBoost, SHAP |
 
