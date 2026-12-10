@@ -2,7 +2,7 @@
 
 Academic group project for Statistical Learning, MSc in Data Science, Sapienza University of Rome (2021–2023).
 
-[Original collaborative repository](https://github.com/SimonePip/SL-Project).
+The original collaborative repository (`SL-Project`) is retained as a private archive.
 
 ## Overview
 
@@ -67,7 +67,7 @@ The processed CSV contains 13,374 records across four classes (4,183 / 6,349 / 2
 
 - [Classification notebook](notebooks_proj/final_project.ipynb): historical feature engineering, model comparison and interpretation.
 - [Figures](figures/): original validation and exploratory interpretation plots.
-- [Original collaborative repository](https://github.com/SimonePip/SL-Project): source provenance, collection and preprocessing notebooks, report and references (access subject to repository permissions).
+- Original collaborative repository (private archive): source provenance, collection and preprocessing notebooks, report and references.
 
 The classification notebook expects `dataset_finale.csv` in its working directory. The CSV is not included in this portfolio pending redistribution rights. Original data collection and preprocessing notebooks are not part of this selection. Main dependencies: Python, pandas, NumPy, Matplotlib, scikit-learn, XGBoost, NLTK, SHAP, tqdm and Jupyter. Historical dependency versions and the exact end-to-end preprocessing provenance have not been established. No rerun was performed.
 
