@@ -7,7 +7,7 @@ MSc Data Science coursework, Sapienza University of Rome.
 | Notebook | Scope |
 | --- | --- |
 | [Graph connectivity](notebooks/graph-connectivity.ipynb) | Comparison of breadth-first search, spectral and matrix-based connectivity methods; timing and connectivity experiments on random graphs. |
-| [Datacenter topologies](notebooks/datacenter-topologies.ipynb) | Simulation of Fat-tree and Jellyfish network topologies, connected components and curve fitting. |
+| [Data center topologies](notebooks/datacenter-topologies.ipynb) | Simulation of Fat-tree and Jellyfish network topologies, connected components and curve fitting. |
 
 ## Historical figures
 
@@ -17,8 +17,8 @@ MSc Data Science coursework, Sapienza University of Rome.
 
 Python, NumPy, NetworkX, pandas, SciPy, scikit-learn, Matplotlib, Plotly, Kaleido and FNSS.
 
-Selected notebooks retain their historical algorithms and saved numerical outputs; filenames and identifying metadata were cleaned. No independent rerun was performed. Graph connectivity's ER complexity analysis omits the quadratic expected edge count at fixed edge probability; the dense matrix-power complexity is also understated. Datacenter fitting MSE uses a different evaluation grid from the sampled edge-removal counts, so the recorded MSE is not a validated fit metric. The topology comparison is exploratory.
+Selected notebooks retain their historical algorithms and saved numerical outputs; filenames and identifying metadata were cleaned. No independent rerun was performed. Graph connectivity's ER complexity analysis omits the quadratic expected edge count at fixed edge probability; the dense matrix-power complexity is also understated. Data center fitting MSE uses a different evaluation grid from the sampled edge-removal counts, so the recorded MSE is not a validated fit metric. The topology comparison is exploratory.
 
 ## Attribution and provenance
 
-The original repository is [Network](https://github.com/SimonePip/Network). The coursework includes collaborative work; individual ownership of specific contributions is not claimed. The original repository also contains earlier notebook versions and a report that have not been included in this collection. 
+The original repository (`Network`) is retained as a private archive. The coursework includes collaborative work; individual ownership of specific contributions is not claimed. The original repository also contains earlier notebook versions and a report that have not been included in this collection.
